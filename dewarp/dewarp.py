@@ -16,7 +16,7 @@ from PIL import Image, ImageTk
 from pillow_heif import register_heif_opener  # For HEIC file support
 
 # Import our modules
-from lib import UnitConverter, ImageCanvas, CornerDetector, ScaleCalibrator
+from dewarp.lib import UnitConverter, ImageCanvas, CornerDetector, ScaleCalibrator
 
 # Register HEIF opener with Pillow to enable HEIC support
 register_heif_opener()

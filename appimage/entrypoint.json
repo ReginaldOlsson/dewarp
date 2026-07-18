@@ -1,0 +1,12 @@
+{
+    "app": "dewarp",
+    "version": "1.0.0",
+    "package": "../",
+    "dependencies": [
+        "requests",
+        "numpy"
+    ],
+    "entrypoint": {
+        "app": "dewarp.dewarp:main"
+    }
+}

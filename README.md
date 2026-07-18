@@ -399,3 +399,9 @@ MIT
 ## Author
 
 Built with OpenCV, cv3, and tkinter.
+
+
+## Release AppImage
+`python -m python_appimage build app ./appimage`
+
+`pip install python-appimage`
